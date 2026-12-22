@@ -1,0 +1,4 @@
+# What AAC may use (runtime/open/policy.rs; packed into /apps/.manifests by tools/build_initfs.py).
+# audio-out: a tile says its word. camera: a photo for a tile, and reading a shared board's code.
+caps: audio-out camera
+why: It uses the camera for a tile's photo, and to read a shared board.
