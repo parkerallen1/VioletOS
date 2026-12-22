@@ -19,7 +19,7 @@ ON_HOME = {
 STUDIO_ON_HOME = {
     "missions", "music", "locomo", "recorder", "calculator", "compass", "notes",
     "faceplate-notes", "arcade", "health", "store", "violet-repos", "settings",
-    "myviolet", "bitchat", "abi64", "sounds",
+    "myviolet", "bitchat", "aac", "abi64", "sounds",
 }
 GAMES = {"chess", "meld", "hypernova", "moonlander", "orbit", "stack", "bastion", "skybreak", "violetcity"}
 
