@@ -354,6 +354,13 @@ fn rule_picture(name: &str) -> Option<[u16; 16]> {
                         .iter()
                         .any(|(a, b)| (dx - a).hypot(dy - b) <= 1.1))
         },
+        // a word that is said: a filled bubble, three dots of it left out, and its tail
+        "aac" => |x, y, dx, _, _| {
+            let corner = (y == 2.0 || y == 10.0) && dx.abs() >= 6.0;
+            let word = between(y, 6.0, 6.0) && [3.0f32, 4.0, 7.0, 8.0, 11.0, 12.0].contains(&x);
+            (between(x, 1.0, 14.0) && between(y, 2.0, 10.0) && !corner && !word)
+                || (between(y, 11.0, 13.0) && x >= 3.0 && x <= 6.0 - (y - 11.0))
+        },
         "scorekeeper" => |x, y, _, _, _| {
             between(y, 3.0, 12.0)
                 && ((between(x, 2.0, 6.0) && (y == 3.0 || y == 12.0 || x == 2.0 || x == 6.0))

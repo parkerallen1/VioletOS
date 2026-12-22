@@ -637,6 +637,8 @@ pub fn on_home(name: &str) -> bool {
             | "health" | "store" | "violet-repos" | "settings" | "myviolet"
             // (9 Dec) Messages is built (bitchat in Studio): its real tile, not the page of one not built
             | "bitchat"
+            // boards that speak: a person who talks with them needs them at hand
+            | "aac"
             | "abi64" | "sounds"
     )
 }
